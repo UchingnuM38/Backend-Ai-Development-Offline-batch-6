@@ -96,3 +96,72 @@
 # print("account2")
 # account2.deposit(40000)
 # account2.withdrawal(8000)
+
+# students = {"Rahim":78,"Salma":92,"Karim":35,"Nila":64}
+# for name,marks in students.items():
+#     print("Name:",name," ","Marks:",marks)
+
+#     if (marks>=80):
+#         grade = ("A+")
+#     elif (marks>=60):
+#         grade=("B")
+#     elif(marks>=40):
+#         grade=("C")
+#     elif (marks<40):
+#         grade=("Fail")
+#     else:
+#         print("Invalid!")
+#     print(f"{name}: {marks}-{grade}")
+
+# total = sum(students.values())
+# avg = total/len(students)
+
+# print("Total: ",total)
+# print("Avarage: ",avg)
+
+# highest_marks = 0
+# highest_studets = ""
+
+# if (marks>highest_marks):
+#     highest_marks = marks
+#     highest_studets = name
+# print("highest marks: ",highest_marks)
+# print("highest name: ",highest_studets)
+
+# passed_students = []
+# for name,marks in students.items():
+#     if (marks>=40):
+#         passed_students.append(name)
+# print("Passed Students: ",passed_students)
+
+# def get_grade(marks):
+#     if marks>=80:
+#         return "A+"
+#     elif marks>=60:
+#         return "B"
+#     elif marks>=40:
+#         return "C"
+#     elif marks<40:
+#         return "Fail"
+#     else:
+#         return "Invalied!"
+# for name,marks in students.items():
+#     grade = get_grade(marks)
+#     print(f"{name}:{marks}-{grade}")
+
+recharge_amount = int(input())
+
+if recharge_amount >= 1000:
+    print("You will get 50% bonus")
+elif recharge_amount >= 500 :
+    print("You will get 25% bonus")
+elif recharge_amount >= 300:
+    print("You will get 15% bonus")
+elif recharge_amount >= 100:
+    print("You will get 7% bonus")
+elif recharge_amount >= 50:
+    print("You will get 5% bonus")
+elif recharge_amount >= 25:
+    print("You will get 2% bonus")
+else:
+    print("No offer available")

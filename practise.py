@@ -1,59 +1,58 @@
+# import time 
+# import sys
+# print("\nSong palying: I think they call this love.\n")
 
-class Students :
-    def __init__(self,name,marks):
-        self.name = name
-        self.marks = marks
-    def show(self):
-        if (self.marks<=40):
-            print(self.name,"Failed")
-        else:
-            print(self.name,"Pass")
-student1 = Students("Uchingnu Marma",98)
-student2 = Students("Usaching Marma",68)
-student3 = Students("Umong Chowdhory",15)
-student1.show()
-student2.show()
-student3.show()
+# lyrics = [
+#     "All I dream is your eyes",
+#     "All I long is your touch",
+#     "And,Darlin,something tells me it's enough,hmm",
+#     "You can say that I'm a fool",
+#     "And I don't know very much",
+#     "I think they call this love....."
+# ]
 
-class Rectangle:
-    def __init__(self,length,width):
-        self.length = length
-        self.width = width
+# timings = [2.0,2.5,3.8,2.0,2.2,2.7]
 
-    def area(self):
-        return "Area: ",self.length * self.width
-    def perimeter(self):
-        return "Perimeter: ",2 * (self.length + self.width)
-rectangle1 = Rectangle(5,8)
-rectangle2 = Rectangle(7,10)
+# typing_speed = 0.05
 
-print(rectangle1.area())
-print(rectangle1.perimeter())
-print(rectangle2.area())
-print(rectangle2.perimeter())
+# for line,delay in zip(lyrics,timings):
+#     for char in line:
+#         sys.stdout.write(char)
+#         sys.stdout.flush()
+#         time.sleep(typing_speed)
+#     print()
+#     time.sleep(delay)
 
-class BankAccount:
-    def __init__(self,owner,balance = 0):
-        self.owner = owner
-        self.balance = balance
-    def deposit(self,amount):
-        self.balance += amount
-        print("Deposited: ",amount)
-        print("Current balance: ",self.balance)
-    def withdrawal(self,amount):
-        if (amount>self.balance):
-            print ("Insuffcient balance! ")
-        else:
-            self.balance -= amount
-            print("Withdrawed: ",amount)
-            print("Owner Balance: ",self.balance)
-account1 = BankAccount("Uchingnu Marma",60000)
-account2 = BankAccount("Usaching Marma",8900)
+import time 
+class Song:
+    def __init__(self,title,lyrics,timing,typing_speed):
+        self.title = title
+        self.lyrics = lyrics
+        self.timing = timing 
+        self.typing_speed = typing_speed
+    def play(self):
+        print("Song playing: ",self.title,"\n")
 
-print("account1")
-account1.deposit(7000)
-account1.withdrawal(10000000)
-print("account2")
-account2.deposit(40000)
-account2.withdrawal(8000)
-        
+        for line,delay in zip(self.lyrics,self.timing):
+            for char in line:
+                print(char,end = "",flush = True)
+                time.sleep(self.typing_speed)
+            print()
+            time.sleep(delay)
+lyrics = [
+    "All I dream is yours eyes",
+    "All I long is your touch",
+    "And, Darling, sometimes tells me it's enough,hmm",
+    "You can say that I'm a fool",
+    "I think they call this love....."
+]
+
+timing = [2.0,2.5,3.8,2.2,2.7]
+my_song = Song(
+    "I think they call this love",
+    lyrics,
+    timing,
+    0.05
+)
+
+my_song.play()
