@@ -59,4 +59,4 @@
 
 print("Uchingu Marma")
 
-print("Auth")
+print("Automatic gi")
